@@ -1,0 +1,11 @@
+# Keep packaged game data, the compiled plugin and the license byte-for-byte stable.
+/data/** -text
+/jars/** binary
+/mod_info.json -text
+/LICENSE -text
+*.md text eol=lf
+*.yml text eol=lf
+*.java text eol=lf
+*.py text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

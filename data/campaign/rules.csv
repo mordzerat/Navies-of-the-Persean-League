@@ -1,0 +1,51 @@
+id,trigger,conditions,script,text,options,notes
+nplAskColors,PopulateOptions,"$menuState == fleetConvMain
+$faction.id == persean
+$entity.npl_command != null
+!$entity.isHostile",,,"npl_colors:""Whose colors are you flying?""",
+nplColors_kazeron,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == kazeron",,"""Kazeron. My father built the guns, my aunt sat on the board that bought them, and my cousin is writing a report on why they cost so much.""
+
+The officer smiles. ""I have the easy job. I just have to hit something.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_westernesse,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == westernesse",,"""Royal Westernesse Navy. Those little lights on the flight deck are for the cameras. The King's people wanted footage of the pilots coming home.""
+
+A glance offscreen. ""We make a point of getting them all in the picture.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_madeira,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == madeira",,"""Madeira. See that strip of brass above the hatch? One punch for every tanker that came home under our escort.""
+
+The captain tips the camera up. The strip runs the width of the bridge.","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_mazalot,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == mazalot",,"""Mazalot Territorial Fleet. Every family in my district has somebody out here. My sister drew a berth on a fuel tender and I drew the bridge.""
+
+""She still says I owe her.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_salamanca,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == salamanca",,"""Salamanca Security. We're licensed to pursue, search and recover stolen cargo anywhere in Yma.""
+
+A second voice, somewhere out of frame, quietly adds, ""With a warrant.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_laicaille,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == laicaille",,"""Laicaille Naval Arsenal. If the chief asks, we're conducting acceptance trials. If Fleet asks, we're on patrol.""
+
+A technician reaches across the pickup to silence a buzzer. ""I'd appreciate it if you didn't ask the chief.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_yesod,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == yesod",,"""Yesod Defense Command. Those tank farms light up every time somebody sweeps them with a rangefinder. Half my watch is spent getting prospectors to point their instruments somewhere else.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_mayasura,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == mayasura",,"""Mayasuran Naval Reserve. Our instructors still run the last sortie of the Garuda. You take the fighters out, get the bombers through, turn for home...""
+
+The officer looks down. ""We changed the ending. You have to bring the crews back.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplColors_olinadu,DialogOptionSelected,"$option == npl_colors
+$entity.npl_command == olinadu",,"""Olinadu. Corporate security, on a League warrant. The company pays the wages and Gens Yaribay pays the company.""
+
+""There's an allowance for explaining that to customs.""","npl_yards:""What's changed at the shipyards?""
+cutCommLink:Thank the officer and close the channel",
+nplAskYards,DialogOptionSelected,$option == npl_yards,,"""Ever see an old Fleet recognition chart? Onslaught in the middle, escorts around it. We built a whole navy around the problem of getting a missile through that screen.""
+
+""Then we met the Threat. One of the things in that first recording was building fresh escorts as fast as we could kill them. The yards got new orders the very next day.""",cutCommLink:Close the channel,

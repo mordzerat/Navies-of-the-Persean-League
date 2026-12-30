@@ -1,0 +1,111 @@
+NPL_TEST Codex npl_recognition = false
+NPL_ROW kazeron 0 FAST null 33 32.0 Persean League fast picket | pl_gyrfalcon_default_D,hammerhead_default_D,brawler_default_D,vigilance_default_D
+NPL_ROW kazeron 1 COMBAT null 64 73.0 Persean League patrol | eagle_default_D,hammerhead_default_D,sunder_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,vigilance_default_D
+NPL_ROW kazeron 2 HEAVY null 115 143.0 Persean League detachment | champion_default_D,champion_default_D,platt_akontion_default_D,hammerhead_default_D,hammerhead_default_D,hammerhead_default_D,hammerhead_default_D,pl_petard_default_D,monitor_default_D,monitor_default_D,monitor_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW kazeron 3 FAST null 26 27.0 Persean League fast picket | pl_gyrfalcon_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW kazeron 4 COMBAT null 62 61.0 Persean League patrol | pl_gyrfalcon,hammerhead,brawler,brawler,pl_petard,pl_petard,vigilance,monitor,monitor
+NPL_ROW kazeron 5 HEAVY null 145 182.0 Persean League detachment | platt_myrina,champion,champion,eagle,gryphon,pl_gyrfalcon,hammerhead,brawler,pl_petard,pl_petard,pl_petard,wayfarer,wayfarer,wayfarer,vigilance,vigilance
+NPL_ROW kazeron 6 FAST null 36 37.0 Persean League fast picket | pl_gyrfalcon,hammerhead,vigilance,vigilance,vigilance
+NPL_ROW kazeron 7 COMBAT null 70 72.0 Persean League patrol | platt_ravelin,hammerhead,sunder,brawler,pl_petard,pl_petard,pl_petard,vigilance,monitor,monitor
+NPL_ROW kazeron 8 HEAVY null 124 158.0 Persean League detachment | champion_default_D,champion_default_D,eagle_default_D,eagle_default_D,platt_ravelin_default_D,hammerhead_default_D,pl_petard_default_D,wayfarer_default_D,wayfarer_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW kazeron 9 FAST null 33 32.0 Persean League fast picket | pl_gyrfalcon,brawler,vigilance,vigilance,vigilance
+NPL_ROW kazeron 10 COMBAT null 54 56.0 Persean League patrol | pl_gyrfalcon,sunder,brawler,pl_petard,vigilance,monitor,vigilance,monitor
+NPL_ROW kazeron 11 HEAVY null 140 170.0 Persean League detachment | champion,gryphon,gryphon,falcon,sunder,platt_ravelin,platt_pheron,platt_xiphos,sunder,wayfarer,wayfarer,monitor,monitor,vigilance,monitor,vigilance
+NPL_ROW madeira 0 FAST null 32 30.0 Persean League fast picket | hammerhead_default_D,brawler_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW madeira 1 COMBAT null 58 58.0 Persean League patrol | platt_ravelin_default_D,platt_xiphos_default_D,brawler_default_D,pl_petard_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,vigilance_default_D
+NPL_ROW madeira 2 HEAVY null 110 127.0 Persean League detachment | eagle_default_D,eagle_default_D,gryphon_default_D,pl_gyrfalcon_default_D,pl_gyrfalcon_default_D,brawler_default_D,brawler_default_D,pl_petard_default_D,pl_petard_default_D,wayfarer_default_D,wayfarer_default_D,monitor_default_D,vigilance_default_D
+NPL_ROW madeira 3 FAST null 35 36.0 Persean League fast picket | sunder_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW madeira 4 COMBAT null 61 68.0 Persean League patrol | eagle,pl_gyrfalcon,platt_pheron,pl_petard,vigilance,vigilance,vigilance,vigilance
+NPL_ROW madeira 5 HEAVY null 105 133.0 Persean League detachment | champion,gryphon,gryphon,gryphon,pl_gyrfalcon,platt_pheron,brawler,vigilance,vigilance,monitor,vigilance
+NPL_ROW madeira 6 FAST null 35 35.0 Persean League fast picket | platt_pheron,hammerhead,vigilance,vigilance,vigilance
+NPL_ROW madeira 7 COMBAT null 79 91.0 Persean League patrol | gryphon,eagle,pl_gyrfalcon,sunder,brawler,pl_petard,pl_petard,pl_petard,vigilance
+NPL_ROW madeira 8 HEAVY null 92 105.0 Persean League detachment | gryphon_default_D,platt_akontion_default_D,falcon_default_D,pl_gyrfalcon_default_D,hammerhead_default_D,pl_petard_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW madeira 9 FAST null 34 33.0 Persean League fast picket | pl_gyrfalcon,brawler,pl_petard,vigilance,vigilance
+NPL_ROW madeira 10 COMBAT null 59 65.0 Persean League patrol | eagle,falcon,hammerhead,brawler,pl_petard,vigilance,vigilance
+NPL_ROW madeira 11 HEAVY null 127 151.0 Persean League detachment | eagle,eagle,eagle,heron,sunder,hammerhead,brawler,pl_petard,pl_petard,pl_petard,pl_petard,wayfarer,wayfarer,wayfarer,monitor
+NPL_ROW fikenhild 0 FAST null 32 31.0 Persean League fast picket | platt_ravelin_default_D,brawler_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW fikenhild 1 COMBAT null 66 80.0 Persean League patrol | champion_default_D,falcon_default_D,pl_gyrfalcon_default_D,pl_petard_default_D,pl_petard_default_D,pl_petard_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW fikenhild 2 HEAVY null 90 99.0 Persean League detachment | eagle_default_D,falcon_default_D,sunder_default_D,sunder_default_D,brawler_default_D,pl_petard_default_D,pl_petard_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW fikenhild 3 FAST null 32 30.0 Persean League fast picket | hammerhead_default_D,platt_xiphos_default_D,brawler_default_D,vigilance_default_D
+NPL_ROW fikenhild 4 COMBAT null 63 73.0 Persean League patrol | gryphon,falcon,sunder,pl_petard,pl_petard,vigilance,vigilance,monitor
+NPL_ROW fikenhild 5 HEAVY null 92 121.0 Persean League detachment | champion,eagle,eagle,eagle,platt_pheron,vigilance,vigilance,monitor,vigilance,vigilance
+NPL_ROW fikenhild 6 FAST null 42 40.0 Persean League fast picket | platt_xiphos,hammerhead,brawler,vigilance,vigilance,vigilance
+NPL_ROW fikenhild 7 COMBAT null 64 67.0 Persean League patrol | falcon,platt_xiphos,hammerhead,pl_petard,pl_petard,vigilance,vigilance,vigilance,monitor
+NPL_ROW fikenhild 8 HEAVY null 106 131.0 Persean League detachment | platt_leonidas_default_D,champion_default_D,gryphon_default_D,pl_gyrfalcon_default_D,hammerhead_default_D,brawler_default_D,pl_petard_default_D,pl_petard_default_D,monitor_default_D,monitor_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW fikenhild 9 FAST null 32 31.0 Persean League fast picket | sunder,platt_xiphos,brawler,vigilance
+NPL_ROW fikenhild 10 COMBAT null 63 69.0 Persean League patrol | eagle,pl_gyrfalcon,hammerhead,brawler,pl_petard,vigilance,vigilance,monitor
+NPL_ROW fikenhild 11 HEAVY null 90 110.0 Persean League detachment | champion,champion,pl_gyrfalcon,gemini,brawler,pl_petard,pl_petard,pl_petard,wayfarer,wayfarer,monitor
+NPL_ROW salamanca 0 FAST null 25 26.0 Persean League fast picket | hammerhead_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW salamanca 1 COMBAT null 43 41.0 Persean League patrol | hammerhead_default_D,brawler_default_D,pl_petard_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW salamanca 2 HEAVY null 95 109.0 Persean League detachment | champion_default_D,platt_goshawk_default_D,pl_gyrfalcon_default_D,platt_ravelin_default_D,gemini_default_D,brawler_default_D,pl_petard_default_D,wayfarer_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,vigilance_default_D
+NPL_ROW salamanca 3 FAST null 30 30.0 Persean League fast picket | platt_pheron_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW salamanca 4 COMBAT null 55 59.0 Persean League patrol | eagle,pl_gyrfalcon,brawler,brawler,pl_petard,monitor,vigilance
+NPL_ROW salamanca 5 HEAVY null 96 110.0 Persean League detachment | champion,gryphon,drover,platt_ravelin,brawler,brawler,pl_petard,pl_petard,wayfarer,vigilance,vigilance,vigilance
+NPL_ROW salamanca 6 FAST null 32 30.0 Persean League fast picket | hammerhead,brawler,vigilance,vigilance,vigilance
+NPL_ROW salamanca 7 COMBAT null 42 41.0 Persean League patrol | hammerhead,platt_ravelin,brawler,vigilance,vigilance,vigilance
+NPL_ROW salamanca 8 HEAVY null 69 66.0 Persean League detachment | platt_goshawk_default_D,hammerhead_default_D,hammerhead_default_D,brawler_default_D,brawler_default_D,brawler_default_D,pl_petard_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW salamanca 9 FAST null 25 25.0 Persean League fast picket | hammerhead,vigilance,vigilance,vigilance
+NPL_ROW salamanca 10 COMBAT null 41 42.0 Persean League patrol | pl_gyrfalcon,hammerhead,vigilance,vigilance,vigilance,vigilance
+NPL_ROW salamanca 11 HEAVY null 86 104.0 Persean League detachment | gryphon,eagle,gryphon,pl_gyrfalcon,brawler,pl_petard,vigilance,vigilance,vigilance,monitor
+NPL_ROW laicaille_habitat 0 FAST null 20 21.0 Persean League fast picket | platt_ravelin_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW laicaille_habitat 1 COMBAT null 35 37.0 Persean League patrol | sunder_default_D,sunder_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW laicaille_habitat 2 HEAVY null 77 83.0 Persean League detachment | heron_default_D,hammerhead_default_D,hammerhead_default_D,brawler_default_D,pl_petard_default_D,wayfarer_default_D,wayfarer_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,monitor_default_D
+NPL_ROW laicaille_habitat 3 FAST null 21 22.0 Persean League fast picket | pl_gyrfalcon_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW laicaille_habitat 4 COMBAT null 32 34.0 Persean League patrol | pl_gyrfalcon,pl_gyrfalcon,vigilance,vigilance
+NPL_ROW laicaille_habitat 5 HEAVY null 58 60.0 Persean League detachment | sunder,sunder,brawler,pl_petard,monitor,vigilance,vigilance,vigilance,monitor
+NPL_ROW laicaille_habitat 6 FAST null 15 15.0 Persean League fast picket | vigilance,vigilance,vigilance
+NPL_ROW laicaille_habitat 7 COMBAT null 46 41.0 Persean League patrol | hammerhead,sunder,brawler,brawler,brawler,vigilance
+NPL_ROW laicaille_habitat 8 HEAVY null 57 62.0 Persean League detachment | platt_goshawk_default_D,hammerhead_default_D,wayfarer_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW laicaille_habitat 9 FAST null 15 15.0 Persean League fast picket | vigilance,vigilance,vigilance
+NPL_ROW laicaille_habitat 10 COMBAT null 32 31.0 Persean League patrol | hammerhead,brawler,vigilance,monitor,vigilance
+NPL_ROW laicaille_habitat 11 HEAVY null 62 72.0 Persean League detachment | gryphon,platt_goshawk,platt_ravelin,pl_petard,vigilance,vigilance,vigilance,vigilance
+NPL_ROW mazalot 0 FAST null 48 48.0 Persean League fast picket | hammerhead_default_D,sunder_default_D,brawler_default_D,pl_petard_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW mazalot 1 COMBAT null 78 89.0 Persean League patrol | gryphon_default_D,eagle_default_D,pl_gyrfalcon_default_D,sunder_default_D,brawler_default_D,brawler_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW mazalot 2 HEAVY null 118 139.0 Persean League detachment | platt_leonidas_default_D,platt_ithaca_default_D,gryphon_default_D,sunder_default_D,gemini_default_D,brawler_default_D,pl_petard_default_D,wayfarer_default_D,wayfarer_default_D,wayfarer_default_D,vigilance_default_D,monitor_default_D,monitor_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW mazalot 3 FAST null 50 41.0 Persean League fast picket | sunder_default_D,brawler_default_D,brawler_default_D,brawler_default_D,brawler_default_D,brawler_default_D,vigilance_default_D
+NPL_ROW mazalot 4 COMBAT null 77 92.0 Persean League patrol | champion,drover,platt_ravelin,sunder,pl_petard,vigilance,vigilance,monitor,vigilance,monitor
+NPL_ROW mazalot 5 HEAVY null 147 168.0 Persean League detachment | platt_myrina,gryphon,platt_akontion,falcon,falcon,hammerhead,platt_ravelin,hammerhead,brawler,pl_petard,pl_petard,wayfarer,wayfarer,wayfarer,vigilance,monitor,monitor
+NPL_ROW mazalot 6 FAST null 40 37.0 Persean League fast picket | pl_gyrfalcon,platt_pheron,brawler,brawler,vigilance
+NPL_ROW mazalot 7 COMBAT null 56 56.0 Persean League patrol | falcon,sunder,hammerhead,brawler,brawler,vigilance,monitor
+NPL_ROW mazalot 8 HEAVY null 151 174.0 Persean League detachment | champion_default_D,gryphon_default_D,gryphon_default_D,falcon_default_D,pl_gyrfalcon_default_D,sunder_default_D,platt_pheron_default_D,hammerhead_default_D,hammerhead_default_D,brawler_default_D,brawler_default_D,pl_petard_default_D,monitor_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW mazalot 9 FAST null 50 48.0 Persean League fast picket | platt_pheron,brawler,pl_petard,pl_petard,pl_petard,vigilance,vigilance,vigilance
+NPL_ROW mazalot 10 COMBAT null 79 83.0 Persean League patrol | platt_antaion,sunder,sunder,brawler,brawler,brawler,pl_petard,pl_petard,monitor,vigilance
+NPL_ROW mazalot 11 HEAVY null 126 153.0 Persean League detachment | champion,eagle,eagle,pl_gyrfalcon,drover,platt_pheron,hammerhead,pl_petard,wayfarer,wayfarer,wayfarer,monitor,monitor,vigilance,monitor
+NPL_ROW yesod 0 FAST null 29 25.0 Persean League fast picket | hammerhead_default_D,brawler_default_D,brawler_default_D,vigilance_default_D
+NPL_ROW yesod 1 COMBAT null 37 35.0 Persean League patrol | hammerhead_default_D,hammerhead_default_D,brawler_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW yesod 2 HEAVY null 71 70.0 Persean League detachment | hammerhead_default_D,sunder_default_D,brawler_default_D,pl_petard_default_D,pl_petard_default_D,pl_petard_default_D,pl_petard_default_D,wayfarer_default_D,wayfarer_default_D,wayfarer_default_D,vigilance_default_D
+NPL_ROW yesod 3 FAST null 27 26.0 Persean League fast picket | platt_ravelin_default_D,brawler_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW yesod 4 COMBAT null 44 41.0 Persean League patrol | sunder,brawler,brawler,vigilance,vigilance,vigilance,vigilance
+NPL_ROW yesod 5 HEAVY null 76 92.0 Persean League detachment | eagle,gryphon,falcon,hammerhead,pl_petard,monitor,vigilance,monitor,vigilance
+NPL_ROW yesod 6 FAST null 22 20.0 Persean League fast picket | brawler,vigilance,vigilance,vigilance
+NPL_ROW yesod 7 COMBAT null 40 41.0 Persean League patrol | platt_pheron,sunder,vigilance,vigilance,vigilance,vigilance
+NPL_ROW yesod 8 HEAVY null 62 63.0 Persean League detachment | falcon_default_D,platt_pheron_default_D,hammerhead_default_D,brawler_default_D,pl_petard_default_D,pl_petard_default_D,pl_petard_default_D,monitor_default_D
+NPL_ROW yesod 9 FAST null 19 15.0 Persean League fast picket | brawler,brawler,vigilance
+NPL_ROW yesod 10 COMBAT null 32 31.0 Persean League patrol | platt_ravelin,brawler,vigilance,vigilance,vigilance
+NPL_ROW yesod 11 HEAVY null 62 60.0 Persean League detachment | hammerhead,hammerhead,hammerhead,brawler,vigilance,vigilance,vigilance,vigilance,vigilance
+NPL_ROW mairaath 0 FAST null 22 20.0 Persean League fast picket | brawler_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW mairaath 1 COMBAT null 32 31.0 Persean League patrol | hammerhead_default_D,sunder_default_D,brawler_default_D,vigilance_default_D
+NPL_ROW mairaath 2 HEAVY null 69 72.0 Persean League detachment | falcon_default_D,pl_gyrfalcon_default_D,hammerhead_default_D,gemini_default_D,pl_petard_default_D,pl_petard_default_D,wayfarer_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW mairaath 3 FAST null 29 25.0 Persean League fast picket | hammerhead_default_D,brawler_default_D,brawler_default_D,vigilance_default_D
+NPL_ROW mairaath 4 COMBAT null 45 42.0 Persean League patrol | pl_gyrfalcon,brawler,brawler,vigilance,vigilance,vigilance,vigilance
+NPL_ROW mairaath 5 HEAVY null 81 98.0 Persean League detachment | platt_leonidas,champion,sunder,sunder,brawler,pl_petard,pl_petard,vigilance,vigilance
+NPL_ROW mairaath 6 FAST null 25 27.0 Persean League fast picket | sunder,vigilance,vigilance,monitor
+NPL_ROW mairaath 7 COMBAT null 38 37.0 Persean League patrol | pl_gyrfalcon,platt_xiphos,brawler,vigilance,vigilance
+NPL_ROW mairaath 8 HEAVY null 63 71.0 Persean League detachment | gryphon_default_D,falcon_default_D,sunder_default_D,brawler_default_D,vigilance_default_D,vigilance_default_D,monitor_default_D,vigilance_default_D
+NPL_ROW mairaath 9 FAST null 22 20.0 Persean League fast picket | hammerhead,brawler,vigilance
+NPL_ROW mairaath 10 COMBAT null 47 45.0 Persean League patrol | platt_xiphos,platt_xiphos,brawler,vigilance,vigilance,vigilance,vigilance
+NPL_ROW mairaath 11 HEAVY null 87 97.0 Persean League detachment | platt_leonidas,gryphon,hammerhead,hammerhead,brawler,brawler,pl_petard,pl_petard,vigilance,monitor
+NPL_ROW olinadu 0 FAST null 12 10.0 Persean League fast picket | brawler_default_D,vigilance_default_D
+NPL_ROW olinadu 1 COMBAT null 36 37.0 Persean League patrol | pl_gyrfalcon_default_D,hammerhead_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW olinadu 2 HEAVY null 43 42.0 Persean League detachment | pl_gyrfalcon_default_D,hammerhead_default_D,brawler_default_D,vigilance_default_D,vigilance_default_D,vigilance_default_D
+NPL_ROW olinadu 3 FAST null 17 16.0 Persean League fast picket | brawler_default_D,vigilance_default_D,monitor_default_D
+NPL_ROW olinadu 4 COMBAT null 31 25.0 Persean League patrol | platt_pheron,brawler,brawler,brawler
+NPL_ROW olinadu 5 HEAVY null 68 67.0 Persean League detachment | falcon,sunder,brawler,brawler,brawler,wayfarer,vigilance,monitor,monitor,vigilance
+NPL_ROW olinadu 6 FAST null 15 16.0 Persean League fast picket | vigilance,vigilance,monitor
+NPL_ROW olinadu 7 COMBAT null 37 36.0 Persean League patrol | sunder,brawler,vigilance,vigilance,vigilance,vigilance
+NPL_ROW olinadu 8 HEAVY null 59 64.0 Persean League detachment | pl_gyrfalcon_default_D,pl_gyrfalcon_default_D,pl_petard_default_D,pl_petard_default_D,vigilance_default_D,monitor_default_D,monitor_default_D,monitor_default_D,vigilance_default_D
+NPL_ROW olinadu 9 FAST null 10 10.0 Persean League fast picket | vigilance,vigilance
+NPL_ROW olinadu 10 COMBAT null 34 34.0 Persean League patrol | pl_gyrfalcon,pl_gyrfalcon,brawler,vigilance
+NPL_ROW olinadu 11 HEAVY null 51 59.0 Persean League detachment | eagle,platt_ravelin,pl_petard,pl_petard,vigilance,monitor,vigilance
+NPL_TEST local=0 federal=108 fp=6124 dp=6681 inflated=45 {federal=108} {federal:ATT=52, federal:PL=118, federal:stock=638}
+NPL_TEST PASS

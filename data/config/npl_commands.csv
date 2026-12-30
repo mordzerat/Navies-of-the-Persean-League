@@ -1,0 +1,10 @@
+id,markets,name,light,medium,heavy,warships,carriers,size,aggression,share
+kazeron,kazeron,Kazeronian Navy,Kazeronian Picket,Kazeronian Line Patrol,Kazeronian Battle Group,5,1,4,2,50
+westernesse,fikenhild|athulf|suddene,Royal Westernesse Navy,Westernesse Crown Patrol,Westernesse Royal Squadron,Westernesse Royal Guard,3,3,3,3,70
+madeira,madeira|cibola,Madeiran Navy,Madeiran Lane Patrol,Madeiran Escort Group,Madeiran Escort Flotilla,4,2,3,2,65
+mazalot,mazalot,Mazalot Territorial Fleet,Mazalot District Patrol,Mazalot Territorial Squadron,Mazalot Guard Flotilla,5,1,2,4,65
+salamanca,salamanca,Salamanca Security Fleet,Salamanca Security Detail,Salamanca Pursuit Group,Salamanca Strike Flotilla,5,1,2,4,70
+laicaille,laicaille_habitat,Laicaille Naval Arsenal,Laicaille Yard Patrol,Laicaille Trials Squadron,Laicaille Arsenal Guard,4,2,3,2,60
+yesod,yesod,Yesod Defense Command,Yesod Fuel Guard,Yesod Intercept Squadron,Yesod Defense Flotilla,5,1,2,2,45
+mayasura,mairaath,Mayasuran Naval Reserve,Mayasuran Reserve Patrol,Mayasuran Reserve Squadron,Mayasuran Reserve Flotilla,3,3,3,2,55
+olinadu,olinadu,Olinadu Corporate Security,Olinadu Company Watch,Olinadu Contract Patrol,Olinadu Security Group,5,1,2,3,60

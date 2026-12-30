@@ -1,0 +1,61 @@
+CATEGORY npl_cat_navies|ships|League navies|root
+CURRENT_CATEGORY npl_cat_navies
+
+BEGIN npl_recognition|Recognizing a patrol
+ICON manual_tripad
+The {{Persean League}} takes its dues in ships, credits and recruits. Its members also fit out patrols for home waters. The name a captain gives over the comm tells you who paid for the ship. Your standing with the whole League determines the reception you get.
+
+Start at {{Kazeron}} or {{Madeira}} to see the larger squadrons. In {{Zagan}}, a single system supports two very different commands. The shared Fleet patrols alongside them all.
+
+Local commands draw on the patrols their ports can already support. Read a squadron's name as a clue to its likely equipment. Always check the actual hulls before committing to a fight.
+END
+
+BEGIN npl_home_navies|Home navies
+ICON ships
+==Kazeronian Navy==
+The great families of {{Thule}} supply Fleet with warships and officers. A Kazeronian Battle Group favors a heavy line. Draw its escorts out of position before trying to turn the flank of a Champion.
+
+==Royal Westernesse Navy==
+The king's subjects on Fikenhild, Athulf and Suddene expect a spectacle. The {{Westernesse Crown Patrol}} favors fast ships and fighter cover. Check for a Drover before chasing a damaged Falcon.
+
+==Madeiran Navy==
+The tankers leaving {{Tyle}} pay for the cargo coming back. The crews of the Madeiran Lane Patrol know what it costs to lose either. Pick off an isolated escort before spending torpedoes against overlapping defensive fire.
+END
+
+BEGIN npl_local_commands|Local commands
+ICON stations
+==Mazalot Territorial Fleet==
+Mazalot once paid its dues through mass conscription. Its {{District Patrol}} favors small combatants. Keep your destroyers together to meet the first rush.
+
+==Yesod Defense Command==
+Across Zagan the {{Yesod Fuel Guard}} protects the League's fuel works. Expect a more measured interception. Leave room to turn away from incoming missiles.
+
+==Salamanca Security Fleet==
+The exiles who seized {{Salamanca}} came from Mazalot with a small fleet. Their successors in Yma still value a fast pursuit. Cover any ship that falls back to vent.
+
+==Laicaille Naval Arsenal==
+Kazeronian families own the yards at {{Laicaille Habitat}} in Isirah. Their trials crews fly an unusual mix of ships. A familiar silhouette deserves a second look.
+END
+
+BEGIN npl_reserves|Reserve and contract patrols
+ICON fighters
+==Mayasuran Naval Reserve==
+Two Herons launched fighters in defense of {{Mairaath}} alongside the MSS Garuda in cycle 82. Reserve crews still study those sorties. Watch the fighter wings while the cruisers maneuver.
+
+==Olinadu Corporate Security==
+Gens Yaribay backs the police corporation on {{Olinadu}} in Kumari Kandam. Its contracts favor light, fast hulls. Keep watch over the slowest ship in your line.
+
+Laicaille remembers the help it once received from Mayasura. Look for reserve crews on light patrols at {{Laicaille Habitat}}. Olinadu's crews take contracts for similar work at {{Kazeron}}.
+END
+
+BEGIN npl_yard_report|Intelligence report on rearmament
+ICON industries
+==Kazeron yard intelligence==
+Fleet built its midline squadrons to fight the {{Hegemony}}. Once an enemy battleship went down, a captain could count on a long wait before a yard sent out its replacement.
+
+If the recordings are genuine, the League's first encounter with the {{Threat}} changed that calculation. The enemy could build replacements during the battle.
+
+The orders that followed called for new hulls and refits under two programs. {{Persean League Additions}} gives member yards designs ranging from torpedo boats to mobile siege guns. {{Against the Threat}} calls for escorts to clear a path through the swarm and striking forces to destroy the source.
+
+No delivery schedules accompanied the report.
+END
