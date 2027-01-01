@@ -1,0 +1,10 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/mordzerat/Navies-of-the-Persean-League/main/data/config/version/npl_navies.version",
+  "modName": "Navies of the Persean League",
+  "directDownloadURL": "https://github.com/mordzerat/Navies-of-the-Persean-League/releases/latest",
+  "modVersion": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
