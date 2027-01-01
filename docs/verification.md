@@ -1,6 +1,8 @@
 # Patrol generation and balance
 
-**Release 1.0.0 · Starsector 0.98.5a-RC10**
+**Tested with release 1.0.0 · Starsector 0.98.5a-RC10**
+
+Release 1.0.1 adds Version Checker support and keeps the same patrol data and code.
 
 The campaign checks use the real game engine without a display. Each profile starts a new campaign from the same sector seed. The test calls the game's military base patrol generator four times per size at each of nine markets, using matched route seeds. Each profile produces 108 patrols. The test checks flagships and faction assignment, then requests full equipment generation for 45 of the patrols. These direct probes include patrol sizes and ports that vanilla would never schedule on its own.
 

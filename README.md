@@ -1,6 +1,8 @@
 # Navies of the Persean League
 
-**[Download v1.0.0 (ZIP)](https://github.com/mordzerat/Navies-of-the-Persean-League/releases/download/v1.0.0/Navies-of-the-Persean-League-1.0.0.zip)** · [Release notes](https://github.com/mordzerat/Navies-of-the-Persean-League/releases/tag/v1.0.0)
+**[Download v1.0.1 (ZIP)](https://github.com/mordzerat/Navies-of-the-Persean-League/releases/download/v1.0.1/Navies-of-the-Persean-League-1.0.1.zip)** · [Release notes](https://github.com/mordzerat/Navies-of-the-Persean-League/releases/tag/v1.0.1)
+
+**v1.0.1** works with the in-game Version Checker in [LunaLib](https://github.com/Lukas22041/LunaLib), which tells you when an update is out. LunaLib is optional. Patrols and dialogue are unchanged from v1.0.0.
 
 **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/) · Standalone · No required mods**
 
@@ -72,7 +74,7 @@ Navies adds no ships or blueprints of its own. A hull must already be available 
 
 Edit `data/config/npl_commands.csv` to change a command’s doctrine or set its share to zero. In `data/config/npl_rosters.csv`, zero excludes a combat hull from that command. Higher values up to four make it more likely to keep a ship already drawn. Restart Starsector after editing.
 
-The [source ZIP](https://github.com/mordzerat/Navies-of-the-Persean-League/releases/download/v1.0.0/Navies-of-the-Persean-League-1.0.0-source.zip) contains the Java code, build script and tests. Use Python 3.10 or later, JDK 17 and the installed game API.
+The [source ZIP](https://github.com/mordzerat/Navies-of-the-Persean-League/releases/download/v1.0.1/Navies-of-the-Persean-League-1.0.1-source.zip) contains the Java code, build script and tests. Use Python 3.10 or later, JDK 17 and the installed game API.
 
 ## Contributing
 

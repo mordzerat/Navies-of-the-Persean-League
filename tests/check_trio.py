@@ -8,7 +8,7 @@ GAME = Path(os.getenv("NPL_GAME", r"C:\Program Files (x86)\Fractal Softworks\Sta
 RELEASES = {
     "platt": HOME.parent / "Against the Threat/release/Against-the-Threat-v1.2.0.zip",
     "pl_additions": HOME.parent / "Persean League Additions/release/Persean-League-Additions-0.9.8.zip",
-    "npl_navies": HOME / "release/Navies-of-the-Persean-League-1.0.0.zip",
+    "npl_navies": HOME / "release/Navies-of-the-Persean-League-1.0.1.zip",
 }
 SOURCES = {"platt": "PL_AgainstTheThreat", "pl_additions": "Persean League Additions"}
 HULLS = {"platt": 30, "pl_additions": 8}

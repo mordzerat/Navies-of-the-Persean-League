@@ -2,7 +2,7 @@
   "id": "npl_navies",
   "name": "Navies of the Persean League",
   "author": "mordzerat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "gameVersion": "0.98.5a-RC10",
   "description": "Nine League commands outfit local patrols under a common flag. Meet the Madeiran escorts, the Royal Westernesse Navy and their rivals. Includes a recognition guide in the Codex. Plays on vanilla or with optional ship packs.",
   "jars": ["jars/npl.jar"],
